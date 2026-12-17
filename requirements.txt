@@ -1,0 +1,10 @@
+torch
+funasr
+modelscope
+numpy
+pandas
+soundfile
+npy-append-array
+scikit-learn
+matplotlib
+tqdm
